@@ -991,3 +991,8 @@ A 2026-11-29 ~2:10 PM EST append adds DISC-0278 (THEOREM with a degenerate kept 
 
 - DISC-0277 → DISC-0278. Label: mathematical. FL's kept limit alpha < -3 partly settled; FL.1 reproduced for n = 1, 2.
 - DISC-0263 → DISC-0278. Label: mathematical. Divergence half of EX.1's convergence window proved for n <= 6.
+
+A 2026-11-29 ~3:15 PM EST append adds DISC-0279 (THEOREM; Theorem FN, finiteness window of G_n for n <= 6) from informational-flux-identity a7971e89521b. File: [mathematics/DISC-0279-theorem-FN-finiteness-window.md](mathematics/DISC-0279-theorem-FN-finiteness-window.md).
+
+- DISC-0278 → DISC-0279. Label: mathematical. FM's kept assumption proved for n <= 6; FM.3 unconditional.
+- DISC-0263 → DISC-0279. Label: mathematical. Both halves of EX.1's window proved for n <= 6.
