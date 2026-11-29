@@ -88,4 +88,4 @@ python3 -m pytest -q tests/test_flux_identity.py -k below_minus3
 
 ## Change History
 - 2026-11-29 ~4:20 PM EST: created.
-
+- 2026-11-29 ~5:15 PM EST: status note. The kept limit 'uniqueness of beta_4' is settled on [-7/2,-13/4] by Theorem FP (informational-flux-identity 214bbd54fb46; DISC-0281): Delta_4' > 0 there, so beta_4 is the unique simple zero on the bracket. The sign between other witnesses stays OPEN. The text above is kept as first written.

@@ -1002,3 +1002,9 @@ A 2026-11-29 ~4:20 PM EST append adds DISC-0280 (THEOREM, kept failure; Theorem 
 - DISC-0279 → DISC-0280. Label: mathematical. FN.2 tails and FN.3 continuity used; open item answered negatively at n = 4.
 - DISC-0278 → DISC-0280. Label: mathematical. n_0(alpha) lower bound not sharp below -3.
 - DISC-0277 → DISC-0280. Label: mathematical. beta_4 analogue of beta_2, beta_3.
+
+A 2026-11-29 ~5:15 PM EST append adds DISC-0281 (THEOREM; Theorem FP, beta_4 unique and simple) from informational-flux-identity 214bbd54fb46. File: [mathematics/DISC-0281-theorem-FP-beta4-unique.md](mathematics/DISC-0281-theorem-FP-beta4-unique.md).
+
+- DISC-0280 → DISC-0281. Label: mathematical. Uniqueness of beta_4 closed on the bracket.
+- DISC-0279 → DISC-0281. Label: mathematical. FN.2 tails, FN.3 holomorphy.
+- DISC-0270 → DISC-0281. Label: mathematical. FE.3 differentiation under the integral.
