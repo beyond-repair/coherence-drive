@@ -129,3 +129,4 @@ None.
 
 ## Change History
 - 2026-11-29 ~12:15 PM EST: created.
+- 2026-11-29 ~12:15 PM EST: status note. The kept limit 'n <= 11 for alpha < -1 OPEN' is settled by Theorem FL (informational-flux-identity 1f073317d67f; DISC-0277): G_(n+1) > G_n for n = 4..11 on [-3,-1]; n = 3 and n = 2 are certified kept failures (crossings beta_3 in (-2.0752,-2.0750), beta_2 in (-1.1503,-1.1501)); n = 1 degenerate (H_1 = +oo for alpha <= -1). The text above is kept as first written.

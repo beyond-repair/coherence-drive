@@ -977,3 +977,12 @@ A 2026-11-29 ~12:15 PM EST append adds DISC-0276 (THEOREM; Theorem FK, explicit 
 - DISC-0267 → DISC-0276. Label: mathematical. FB.1 split, Pi bound and Arb W routine reused.
 - DISC-0261 → DISC-0276. Label: mathematical. EV.1 coefficients in the Koenigs ratio lemma FK.1(S).
 - DISC-0263 → DISC-0276. Label: mathematical. EX.2 monotonicity of W gives cell minima.
+
+A 2026-11-29 ~12:15 PM EST append adds DISC-0277 (THEOREM with kept failures; Theorem FL, small-n monotonicity on [-3,-1], sharp start index on [-3,1)) from informational-flux-identity 1f073317d67f. File: [mathematics/DISC-0277-theorem-FL-monotone-negative-alpha.md](mathematics/DISC-0277-theorem-FL-monotone-negative-alpha.md).
+
+- DISC-0276 → DISC-0277. Label: mathematical. Kept limit n <= 11 for alpha < -1 closed; FK.5(c) used in FL.5.
+- DISC-0273 → DISC-0277. Label: mathematical. FH.4 used; alpha < -1 settled on [-3,-1].
+- DISC-0272 → DISC-0277. Label: mathematical. FG.4 and beta_c used in the sharp index k(alpha).
+- DISC-0271 → DISC-0277. Label: mathematical. FF.1 method/tasks reused; kept failure FF.2 stands and is extended below -1.
+- DISC-0268 → DISC-0277. Label: mathematical. FC.1 evaluator and FC.2 tail reused.
+- DISC-0270 → DISC-0277. Label: mathematical. FE.3 differentiation under the integral for the crossing derivatives.

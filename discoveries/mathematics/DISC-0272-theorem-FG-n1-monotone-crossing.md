@@ -84,3 +84,4 @@ A rate for 3^n D_n → V(α) sharp enough to give m > C/3 beyond n = 11.
 ## Change History
 - 2026-11-23 ~9:20 AM EST: created.
 - 2026-11-23 ~10:15 AM EST: status note. The kept limit "monotonicity for n >= 11 OPEN" is settled by Theorem FH (informational-flux-identity 193d366ba0b3; DISC-0273): 3^n(G_(n+1) - G_n) >= 0.048434 > 0 for every n >= 11 on real alpha in [-1,1). The text above is kept as first written.
+- 2026-11-29 ~12:15 PM EST: status note. Below alpha = -1 the n = 1 step is degenerate (Theorem FL.1, informational-flux-identity 1f073317d67f; DISC-0277): H_1 = +oo for alpha <= -1, so G_2 < G_1 = +oo on (-2,-1] and the step is undefined on [-3,-2]. beta_c is used in FL.5's sharp start index. The text above is kept as first written.
