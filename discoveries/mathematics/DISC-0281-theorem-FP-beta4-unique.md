@@ -97,4 +97,4 @@ python3 -m pytest -q tests/test_flux_identity.py -k minus3
 
 ## Change History
 - 2026-11-29 ~5:15 PM EST: created.
-
+- 2026-11-29 ~6:10 PM EST: status note. The open sign question on [-15/2,-7/2] and [-13/4,-3] is settled by Theorem FQ (informational-flux-identity aa84ff2bf8cb; DISC-0282): Delta_4 < 0 on [-15/2,-7/2] and Delta_4 > 0 on [-13/4,-3], so beta_4 is the only zero on [-15/2,-3]. The interval (-8,-15/2) stays OPEN. The text above is kept as first written.

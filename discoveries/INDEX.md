@@ -1008,3 +1008,11 @@ A 2026-11-29 ~5:15 PM EST append adds DISC-0281 (THEOREM; Theorem FP, beta_4 uni
 - DISC-0280 → DISC-0281. Label: mathematical. Uniqueness of beta_4 closed on the bracket.
 - DISC-0279 → DISC-0281. Label: mathematical. FN.2 tails, FN.3 holomorphy.
 - DISC-0270 → DISC-0281. Label: mathematical. FE.3 differentiation under the integral.
+
+A 2026-11-29 ~6:10 PM EST append adds DISC-0282 (THEOREM; Theorem FQ, sign of Delta_4 between witnesses) from informational-flux-identity aa84ff2bf8cb. File: [mathematics/DISC-0282-theorem-FQ-delta4-sign.md](mathematics/DISC-0282-theorem-FQ-delta4-sign.md).
+
+- DISC-0280 → DISC-0281 → DISC-0282. Label: mathematical. FO witnesses -> FP uniqueness on the bracket -> FQ sign on [-15/2,-7/2] and [-13/4,-3].
+- DISC-0281 → DISC-0282. Label: mathematical. FP kept limit 'sign between witnesses' closed (except (-8,-15/2)).
+- DISC-0280 → DISC-0282. Label: mathematical. FO evaluator and witnesses.
+- DISC-0279 → DISC-0282. Label: mathematical. FN.2 tails, FN.3 finiteness window.
+- DISC-0277 → DISC-0282. Label: mathematical. FL.2 positivity on [-3,-1].
