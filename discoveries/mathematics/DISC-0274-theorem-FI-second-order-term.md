@@ -111,3 +111,4 @@ None.
 
 ## Change History
 - 2026-11-29 ~6:30 AM EST: created.
+- 2026-11-29 ~12:15 PM EST: status note. Theorem FK (informational-flux-identity 845cccce4496; DISC-0276) proves FI.3's limit with an explicit Arb-certified remainder, |(5/3)^n(3^n D_n - V) - V2| <= C3 (5/9)^n for every n >= 12 on -3 <= Re alpha < 1 (FK.1/FK.2 written lemmas with exact/Arb checks, not formalised in a proof assistant). So the 'conditional on a prose proof' status of FI.1-FI.3 becomes THEOREM on -3 <= Re alpha < 1; for Re alpha < -3 it stays conditional on FI's prose proof. The open items 'explicit n0', 'remainder rate', 'third-order term' and 'alpha = -2/3' are settled on [-3,1) (FK.4 V3 = -(1/4) int t^(2-alpha) f R^2; FK.5). Independent mpmath check of V3(0), V3(-2/3) held. The text above is kept as first written.

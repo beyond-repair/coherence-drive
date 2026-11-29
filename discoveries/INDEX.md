@@ -969,3 +969,11 @@ A 2026-11-29 ~9:05 AM EST append adds DISC-0275 (THEOREM; Theorem FJ, kappa_n < 
 - DISC-0129 → DISC-0275. Label: mathematical. Level-4 ceiling of BA's sign certificate removed; all alpha in (0,1).
 - DISC-0132 → DISC-0275. Label: mathematical. BB.1 formula and BB.2 bound on Y_n used directly.
 - DISC-0130 → DISC-0275. Label: conceptual. Kept failure BA.1 retained: the sign is a stencil defect, not an informational residual.
+
+A 2026-11-29 ~12:15 PM EST append adds DISC-0276 (THEOREM; Theorem FK, explicit remainder for V2 and third-order term V3) from informational-flux-identity 845cccce4496. File: [mathematics/DISC-0276-theorem-FK-remainder-rate-third-order.md](mathematics/DISC-0276-theorem-FK-remainder-rate-third-order.md).
+
+- DISC-0274 → DISC-0276. Label: mathematical. FI.1-FI.3 proved with explicit rate (5/9)^n on -3 <= Re a < 1; explicit n0; alpha = -2/3 to next order.
+- DISC-0273 → DISC-0276. Label: mathematical. Kept limit alpha < -1 closed for n >= 12 on [-3,-1] (FK.5(c)).
+- DISC-0267 → DISC-0276. Label: mathematical. FB.1 split, Pi bound and Arb W routine reused.
+- DISC-0261 → DISC-0276. Label: mathematical. EV.1 coefficients in the Koenigs ratio lemma FK.1(S).
+- DISC-0263 → DISC-0276. Label: mathematical. EX.2 monotonicity of W gives cell minima.
