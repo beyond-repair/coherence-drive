@@ -92,3 +92,4 @@ Repository: `cd informational-flux-identity && git checkout 3b98cd7 && python3 s
 ## Change History
 
 - 2026-10-22. Initial archive entry.
+- 2026-11-29 ~9:05 AM EST: status note. BB.1 and BB.2 are used by Theorem FJ (informational-flux-identity 6ed602d4a370; DISC-0275) to prove kappa_n < 0 at every finite level for every alpha in (0,1). The text above is kept as first written.

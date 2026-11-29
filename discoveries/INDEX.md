@@ -963,3 +963,9 @@ A 2026-11-29 ~6:30 AM EST append adds DISC-0274 (THEOREM, conditional on the rep
 - DISC-0267 → DISC-0274. Label: mathematical. FB.1 split and FB.2 bound reused; FB.3 range extended to Re a < 1.
 - DISC-0261 → DISC-0274. Label: mathematical. EV.1 Koenigs coefficient -1/20 gives Q.
 - DISC-0262 → DISC-0274. Label: mathematical. W(alpha-1) holomorphic; EW's open 'next term of 3^n H_n(0)' closed.
+
+A 2026-11-29 ~9:05 AM EST append adds DISC-0275 (THEOREM; Theorem FJ, kappa_n < 0 at every level) from informational-flux-identity 6ed602d4a370. File: [mathematics/DISC-0275-theorem-FJ-mesh-residual-sign-all-levels.md](mathematics/DISC-0275-theorem-FJ-mesh-residual-sign-all-levels.md).
+
+- DISC-0129 → DISC-0275. Label: mathematical. Level-4 ceiling of BA's sign certificate removed; all alpha in (0,1).
+- DISC-0132 → DISC-0275. Label: mathematical. BB.1 formula and BB.2 bound on Y_n used directly.
+- DISC-0130 → DISC-0275. Label: conceptual. Kept failure BA.1 retained: the sign is a stencil defect, not an informational residual.

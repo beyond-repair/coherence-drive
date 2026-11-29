@@ -89,3 +89,4 @@ git clone https://github.com/beyond-repair/informational-flux-identity && git ch
 ## Change History
 
 - 2026-10-22. Initial archive entry.
+- 2026-11-29 ~9:05 AM EST: status note. Open item 'certified levels >= 5': the SIGN of kappa_n is proved negative at every level n >= 1 and every alpha in (0,1) by Theorem FJ (informational-flux-identity 6ed602d4a370; DISC-0275), kappa_n <= -0.972 (2/5)^n / R_n. Certified values for n >= 5 remain open. The text above is kept as first written.
