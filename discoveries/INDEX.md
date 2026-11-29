@@ -956,3 +956,10 @@ A 2026-11-23 ~10:15 AM EST append adds DISC-0273 (THEOREM; Theorem FH, monotonic
 - DISC-0271 → DISC-0273. Label: mathematical. FF.1 (2 <= n <= 10) composed with FH.3; n >= 11 kept limit closed.
 - DISC-0272 → DISC-0273. Label: mathematical. FG.4 (n = 1) composed; n >= 11 kept limit closed.
 - DISC-0267 → DISC-0273. Label: mathematical. FB.2 C <= 1095.75 sharpened to U <= 306.99; FB.4 lower bound reused.
+
+A 2026-11-29 ~6:30 AM EST append adds DISC-0274 (THEOREM, conditional on the repo's prose proof; Theorem FI, second-order term V2 = (2+3a) W(a-1)/120) from informational-flux-identity a315fd735f49. File: [mathematics/DISC-0274-theorem-FI-second-order-term.md](mathematics/DISC-0274-theorem-FI-second-order-term.md).
+
+- DISC-0273 → DISC-0274. Label: mathematical. Kept limits alpha < -1, non-real alpha and next-order term settled asymptotically.
+- DISC-0267 → DISC-0274. Label: mathematical. FB.1 split and FB.2 bound reused; FB.3 range extended to Re a < 1.
+- DISC-0261 → DISC-0274. Label: mathematical. EV.1 Koenigs coefficient -1/20 gives Q.
+- DISC-0262 → DISC-0274. Label: mathematical. W(alpha-1) holomorphic; EW's open 'next term of 3^n H_n(0)' closed.

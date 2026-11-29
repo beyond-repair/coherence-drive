@@ -82,3 +82,4 @@ In informational-flux-identity @ 7d8d12e: python scripts/gasket_fractional_corne
 ## Change History
 - 2026-11-23 ~4:15 AM EST: created.
 - 2026-11-23 ~5:05 AM EST: status note. The kept limit "n ≤ 10 from below is OBSERVED only" is closed for 2 ≤ n ≤ 10 by Theorem FC (informational-flux-identity 0f0ca3bd3e5d; DISC-0268) and is false at n = 1 for α ∈ (−1, −3/4] (kept failure FC.3). The text above is kept as first written.
+- 2026-11-29 ~6:30 AM EST: status note. FB.3's limit 3^n D_n -> V, stated for -1 <= Re alpha < 1, is extended to all of Re alpha < 1 by Theorem FI (informational-flux-identity a315fd735f49; DISC-0274), conditional on FI.3's prose dominated-convergence proof. The text above is kept as first written.

@@ -83,3 +83,4 @@ Extend the cell certificate below α = −1 (needs a different tail than t^−a 
 
 ## Change History
 - 2026-11-23 ~10:15 AM EST: created.
+- 2026-11-29 ~6:30 AM EST: status note. The kept limits 'alpha < -1, non-real alpha' and 'closed form of the next-order term' are settled asymptotically by Theorem FI (informational-flux-identity a315fd735f49; DISC-0274), conditional on FI.3's prose proof: (5/3)^n[3^n D_n - V] -> (2+3a) W(a-1)/120 on Re a < 1, so G_(n+1) > G_n for n >= n1(alpha) for every real alpha < 1 (n1 not explicit). The finite-n U - L gap stays OPEN. The text above is kept as first written.
