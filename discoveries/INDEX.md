@@ -986,3 +986,8 @@ A 2026-11-29 ~12:15 PM EST append adds DISC-0277 (THEOREM with kept failures; Th
 - DISC-0271 → DISC-0277. Label: mathematical. FF.1 method/tasks reused; kept failure FF.2 stands and is extended below -1.
 - DISC-0268 → DISC-0277. Label: mathematical. FC.1 evaluator and FC.2 tail reused.
 - DISC-0270 → DISC-0277. Label: mathematical. FE.3 differentiation under the integral for the crossing derivatives.
+
+A 2026-11-29 ~2:10 PM EST append adds DISC-0278 (THEOREM with a degenerate kept failure; Theorem FM, exact divergence threshold of H_n for n <= 6) from informational-flux-identity b6b75e3c3fd4. File: [mathematics/DISC-0278-theorem-FM-divergence-threshold.md](mathematics/DISC-0278-theorem-FM-divergence-threshold.md).
+
+- DISC-0277 → DISC-0278. Label: mathematical. FL's kept limit alpha < -3 partly settled; FL.1 reproduced for n = 1, 2.
+- DISC-0263 → DISC-0278. Label: mathematical. Divergence half of EX.1's convergence window proved for n <= 6.

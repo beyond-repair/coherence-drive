@@ -141,3 +141,4 @@ None.
 
 ## Change History
 - 2026-11-29 ~12:15 PM EST: created.
+- 2026-11-29 ~2:10 PM EST: status note. The kept limit 'alpha < -3 OPEN' is partly settled by Theorem FM (informational-flux-identity b6b75e3c3fd4; DISC-0278): H_n = +oo for alpha <= -2^(n-1) (n <= 6), so the step n -> n+1 is degenerate on (-2^n,-2^(n-1)] and k(alpha) >= min{n: alpha > -2^(n-1)}. Non-degenerate monotonicity below -3 stays OPEN. The text above is kept as first written.
