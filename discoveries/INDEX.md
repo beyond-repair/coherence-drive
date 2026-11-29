@@ -996,3 +996,9 @@ A 2026-11-29 ~3:15 PM EST append adds DISC-0279 (THEOREM; Theorem FN, finiteness
 
 - DISC-0278 → DISC-0279. Label: mathematical. FM's kept assumption proved for n <= 6; FM.3 unconditional.
 - DISC-0263 → DISC-0279. Label: mathematical. Both halves of EX.1's window proved for n <= 6.
+
+A 2026-11-29 ~4:20 PM EST append adds DISC-0280 (THEOREM, kept failure; Theorem FO, monotonicity in n fails below -3 at n = 4) from informational-flux-identity 86580bb717f6. File: [mathematics/DISC-0280-theorem-FO-below-minus3-crossing.md](mathematics/DISC-0280-theorem-FO-below-minus3-crossing.md).
+
+- DISC-0279 → DISC-0280. Label: mathematical. FN.2 tails and FN.3 continuity used; open item answered negatively at n = 4.
+- DISC-0278 → DISC-0280. Label: mathematical. n_0(alpha) lower bound not sharp below -3.
+- DISC-0277 → DISC-0280. Label: mathematical. beta_4 analogue of beta_2, beta_3.

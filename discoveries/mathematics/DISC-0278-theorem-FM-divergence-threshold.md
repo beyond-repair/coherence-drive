@@ -94,3 +94,4 @@ python3 -m pytest -q tests/test_flux_identity.py -k divergence_threshold
 ## Change History
 - 2026-11-29 ~2:10 PM EST: created.
 - 2026-11-29 ~3:15 PM EST: status note. The kept assumption 'EX.1 finiteness half' is proved for n <= 6 by Theorem FN (informational-flux-identity a7971e89521b; DISC-0279): D_n has no root in [0,oo) and |f_n| <= C_n t^-k_n for t >= T_n, so FM.3 is unconditional for n <= 5. The text above is kept as first written.
+- 2026-11-29 ~4:20 PM EST: status note. Theorem FO (informational-flux-identity 86580bb717f6; DISC-0280): the lower bound k(alpha) >= n_0(alpha) is not sharp below -3; G_5 < G_4 at alpha = -15/2, -7, -4, -7/2. The text above is kept as first written.
