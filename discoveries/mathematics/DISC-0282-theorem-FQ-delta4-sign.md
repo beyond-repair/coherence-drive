@@ -109,3 +109,4 @@ python3 -m pytest -q tests/test_flux_identity.py -k BelowMinus3SignTests
 
 ## Change History
 - 2026-11-29 ~6:10 PM EST: created.
+- 2026-11-29 ~7:10 PM EST: status note. The open item "n ≥ 5 below −3" is settled for n = 5 by Theorem FR (informational-flux-identity 0f42b654de0c; DISC-0283): Δ₅ = G₆ − G₅ < 0 on [−15/2, −41/8], > 0 on [−81/16, −3], with a unique simple zero β₅ ∈ (−41/8, −81/16). Steps n ≥ 6 below −3 stay OPEN. The text above is kept as first written.

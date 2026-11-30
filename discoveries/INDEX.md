@@ -1016,3 +1016,12 @@ A 2026-11-29 ~6:10 PM EST append adds DISC-0282 (THEOREM; Theorem FQ, sign of De
 - DISC-0280 → DISC-0282. Label: mathematical. FO evaluator and witnesses.
 - DISC-0279 → DISC-0282. Label: mathematical. FN.2 tails, FN.3 finiteness window.
 - DISC-0277 → DISC-0282. Label: mathematical. FL.2 positivity on [-3,-1].
+
+A 2026-11-29 ~7:10 PM EST append adds DISC-0283 (THEOREM; Theorem FR, the n = 5 step below -3, kept failure of monotonicity at n = 5) from informational-flux-identity 0f42b654de0c. File: [mathematics/DISC-0283-theorem-FR-delta5-n5-step.md](mathematics/DISC-0283-theorem-FR-delta5-n5-step.md).
+
+- DISC-0282 → DISC-0283. Label: mathematical. FQ kept limit 'n >= 5 below -3' settled for n = 5 on [-15/2,-3].
+- DISC-0280 → DISC-0283. Label: mathematical. FO exact-rational evaluator reused.
+- DISC-0279 → DISC-0283. Label: mathematical. FN.2 tails (n = 5, 6), FN.3 finiteness window.
+- DISC-0277 → DISC-0283. Label: mathematical. FL.2 positivity of G_6 - G_5 on [-3,-1].
+- DISC-0271 → DISC-0283. Label: mathematical. FF positivity of G_6 - G_5 on [-1,1).
+- DISC-0270 → DISC-0283. Label: mathematical. FE.3 differentiation under the integral (Taylor/Lagrange step).
