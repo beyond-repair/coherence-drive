@@ -1025,3 +1025,12 @@ A 2026-11-29 ~7:10 PM EST append adds DISC-0283 (THEOREM; Theorem FR, the n = 5 
 - DISC-0277 → DISC-0283. Label: mathematical. FL.2 positivity of G_6 - G_5 on [-3,-1].
 - DISC-0271 → DISC-0283. Label: mathematical. FF positivity of G_6 - G_5 on [-1,1).
 - DISC-0270 → DISC-0283. Label: mathematical. FE.3 differentiation under the integral (Taylor/Lagrange step).
+
+A 2026-11-29 ~8:25 PM EST append adds DISC-0284 (THEOREM; Theorem FS, FN's tail bound for every n and the n = 6 step below -3, kept failure of monotonicity at n = 6) from informational-flux-identity e5cb2bc21a3a. File: [mathematics/DISC-0284-theorem-FS-general-tail-delta6-n6-step.md](mathematics/DISC-0284-theorem-FS-general-tail-delta6-n6-step.md).
+
+- DISC-0283 → DISC-0284. Label: mathematical. FR kept limit 'n >= 6 below -3' settled for n = 6 on [-15/2,-3]; FR evaluator and Taylor/Lagrange cell test reused.
+- DISC-0279 → DISC-0284. Label: mathematical. FS.1 generalizes FN.2 (tail bound, same C_n) to every n and every t > 0; FS.2 generalizes FN.3's finiteness window (-2^(n-1),1) to every n.
+- DISC-0278 → DISC-0284. Label: mathematical. FM.2 divergence threshold now implied for every n by FS.1's lower bound.
+- DISC-0277 → DISC-0284. Label: mathematical. FL product/rational form of f_n; FL.2 positivity of G_7 - G_6 on [-3,-1].
+- DISC-0271 → DISC-0284. Label: mathematical. FF positivity of G_7 - G_6 on [-1,1).
+- DISC-0270 → DISC-0284. Label: mathematical. FE.3 differentiation under the integral, re-applied for every n (FS.2) and in the Taylor/Lagrange step.

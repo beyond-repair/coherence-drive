@@ -87,3 +87,4 @@ python3 -m pytest -q tests/test_flux_identity.py -k finiteness_window
 ## Change History
 - 2026-11-29 ~3:15 PM EST: created.
 - 2026-11-29 ~4:20 PM EST: status note. The open item 'monotonicity below -3' is answered negatively at n = 4 by Theorem FO (informational-flux-identity 86580bb717f6; DISC-0280): G_5 < G_4 at alpha = -7/2 (certified), crossing beta_4 in (-7/2,-13/4). The text above is kept as first written.
+- 2026-11-29 ~8:25 PM EST: status extension. FN.2's tail bound |f_n| ≤ C_n t^{−(2^{n−1}+1)} (certified here for n ≤ 6 and t ≥ T_n) is now proved by hand for every n and every t > 0 by Theorem FS.1 (informational-flux-identity e5cb2bc21a3a; DISC-0284), with the same constant C_n = 3^n·5^{n·2^{n−1}} (= 2·|lead N_n/lead D_n|); FS.2 extends FN.3's window (−2^{n−1}, 1) to every n. The FN statements above stay as first written and remain valid; nothing is withdrawn.

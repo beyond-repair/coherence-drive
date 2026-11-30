@@ -110,3 +110,4 @@ python3 -m pytest -q tests/test_flux_identity.py -k theorem_fr
 
 ## Change History
 - 2026-11-29 ~7:10 PM EST: created.
+- 2026-11-29 ~8:25 PM EST: status note. The open item "n ≥ 6 below −3" is settled for n = 6 by Theorem FS (informational-flux-identity e5cb2bc21a3a; DISC-0284): Δ₆ = G₇ − G₆ < 0 on [−15/2, −59/8], Δ₆′ > 0 on [−59/8, −29/4], Δ₆ > 0 on [−29/4, −3], with a unique simple zero β₆ ∈ (−59/8, −29/4). FS.1 also removes the 'FN covers only n ≤ 6' obstruction. Steps n ≥ 7 below −3 stay OPEN. The text above is kept as first written.
