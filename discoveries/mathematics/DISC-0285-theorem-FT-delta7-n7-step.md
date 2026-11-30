@@ -148,3 +148,4 @@ python3 -m pytest -q tests/test_flux_identity.py -k BelowMinus3N7
 
 ## Change History
 - 2026-11-29 ~11:30 PM EST: created.
+- 2026-11-30 ~12:45 AM EST: status note. The open item "any β₇ < −15/2 OPEN (not claimed to exist)" is resolved by Theorem FU (informational-flux-identity fa9497530fb7; DISC-0286): Δ₇ < 0 on (−64, −64 + ε₇] (FU.1, ε₇ ≥ 0.01683), so with FT.1 Δ₇ has a sign change (odd zero count) in (−64 + ε₇, −15/2), and every zero of Δ₇ on (−64, 1) lies there. β₇ therefore EXISTS (THEOREM); n = 7 is a kept failure of monotonicity, further left. The observed bracket above, (−10.19073486, −10.19067383), lies inside the proved interval and is consistent with it; it remains OBSERVED (uniqueness and location not certified). The text above is kept as first written.

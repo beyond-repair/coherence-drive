@@ -1042,3 +1042,11 @@ A 2026-11-29 ~11:30 PM EST append adds DISC-0285 (THEOREM; Theorem FT, the n = 7
 - DISC-0279 → DISC-0285. Label: mathematical. FN tail bound / finiteness window line (FS.1-FS.2 for every n) supplies the n = 7, 8 tails.
 - DISC-0277 → DISC-0285. Label: mathematical. FL product/rational form; FL.2 positivity of G_8 - G_7 on [-3,-1].
 - DISC-0271 → DISC-0285. Label: mathematical. FF positivity of G_8 - G_7 on [-1,1).
+
+A 2026-11-30 ~12:45 AM EST append adds DISC-0286 (THEOREM; Theorem FU, monotonicity in n fails for every n next to the pole -2^(n-1); beta_7 exists; Delta_4, Delta_5 closed on their whole windows) from informational-flux-identity fa9497530fb7. File: [mathematics/DISC-0286-theorem-FU-pole-side-failure-every-n.md](mathematics/DISC-0286-theorem-FU-pole-side-failure-every-n.md).
+
+- DISC-0285 → DISC-0286. Label: mathematical. FT's 'beta_7 < -15/2 OPEN' resolved: sign change exists in (-64+eps_7,-15/2), consistent with the archive's observed bracket (-10.19073486,-10.19067383).
+- DISC-0284 → DISC-0286. Label: mathematical. FS.1 tails / FS.2 window and FS Taylor cells used; FS kept limit (-2^(n-1),-15/2) closed for n = 4, 5.
+- DISC-0283 → DISC-0286. Label: mathematical. FR's [-15/2,-3] picture plus FU.1/FU.3 closes Delta_5 on (-16,1); FR float evaluator used in CI test.
+- DISC-0279 → DISC-0286. Label: mathematical. finiteness window / tail-bound line (FN -> FS.1) locates the pole -2^(n-1) used by FU.1.
+- DISC-0271 → DISC-0286. Label: mathematical. FF (with FH) Delta_n > 0 on [-1,1), right end of the FU.2 sign-change argument.
