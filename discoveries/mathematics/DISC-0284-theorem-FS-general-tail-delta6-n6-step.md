@@ -191,3 +191,4 @@ python3 -m pytest -q tests/test_flux_identity.py -k theorem_fs
 
 ## Change History
 - 2026-11-29 ~8:25 PM EST: created.
+- 2026-11-29 ~11:30 PM EST: status note. The open item "n ≥ 7 below −3" is settled for n = 7 on [−15/2, −3] by Theorem FT (informational-flux-identity 9adacd70c109; DISC-0285): Δ₇ = G₈ − G₇ > 0 on all of [−15/2, −3] (36 Arb cells), so with FL.2 and FF G₈ > G₇ on [−15/2, 1) and Δ₇ has no zero there. Unlike n = 4, 5, 6 there is no crossing in this window; any β₇ < −15/2 stays OPEN (the archive observes, not certifies, a sign change near −10.1907). Steps n ≥ 8 below −3 and Δ₆ on (−32, −15/2) stay OPEN. The text above is kept as first written.

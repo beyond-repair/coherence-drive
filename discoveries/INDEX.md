@@ -1034,3 +1034,11 @@ A 2026-11-29 ~8:25 PM EST append adds DISC-0284 (THEOREM; Theorem FS, FN's tail 
 - DISC-0277 → DISC-0284. Label: mathematical. FL product/rational form of f_n; FL.2 positivity of G_7 - G_6 on [-3,-1].
 - DISC-0271 → DISC-0284. Label: mathematical. FF positivity of G_7 - G_6 on [-1,1).
 - DISC-0270 → DISC-0284. Label: mathematical. FE.3 differentiation under the integral, re-applied for every n (FS.2) and in the Taylor/Lagrange step.
+
+A 2026-11-29 ~11:30 PM EST append adds DISC-0285 (THEOREM; Theorem FT, the n = 7 step below -3: Delta_7 > 0 on [-15/2,-3], no crossing there) from informational-flux-identity 9adacd70c109. File: [mathematics/DISC-0285-theorem-FT-delta7-n7-step.md](mathematics/DISC-0285-theorem-FT-delta7-n7-step.md).
+
+- DISC-0284 → DISC-0285. Label: mathematical. FS kept limit 'n >= 7 below -3' settled for n = 7 on [-15/2,-3]; FS evaluator, FS.1 tails (C_7, C_8) and FS.2 window (-64,1) reused.
+- DISC-0283 → DISC-0285. Label: mathematical. FR Taylor/Lagrange cell test and float evaluator reused; contrast: FR kept failure at n = 5, none at n = 7 on [-15/2,-3].
+- DISC-0279 → DISC-0285. Label: mathematical. FN tail bound / finiteness window line (FS.1-FS.2 for every n) supplies the n = 7, 8 tails.
+- DISC-0277 → DISC-0285. Label: mathematical. FL product/rational form; FL.2 positivity of G_8 - G_7 on [-3,-1].
+- DISC-0271 → DISC-0285. Label: mathematical. FF positivity of G_8 - G_7 on [-1,1).
