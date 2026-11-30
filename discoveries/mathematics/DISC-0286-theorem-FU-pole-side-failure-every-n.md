@@ -209,3 +209,4 @@ python3 -m pytest -q tests/test_flux_identity.py -k PoleSide
 
 ## Change History
 - 2026-11-30 ~12:45 AM EST: created.
+- 2026-11-30 ~7:10 AM EST: status note. The open item "Closure of Δ₆ on [−32 + ε₆, −15/2]" (Open Questions, Mathematical Status, Next Experiments) is closed by Theorem FV (informational-flux-identity ae140b715461; DISC-0287): FU.3's unchanged code at n = 6 (FU_NS=6) certifies Δ₆ < 0 on [−32 + ε₆, −15/2] with 163 Arb cells (largest upper bound −5.2635·10¹⁷), so with FU.1, FS.3/FS.4, FL.2 and FF, β₆ ∈ (−59/8, −29/4) is the only zero of Δ₆ on (−32, 1) (THEOREM). The doc slip in Falsification Attempts item 5 (FU_NS default '4,5,6' while n = 6 was unclaimed) is thereby RESOLVED; the 'single process' wording in FU's own GASKET section is unchanged (FV's text says 6 workers, matching the code). The OBSERVED 26-point Δ₆ scan above is consistent with FV. The text above is kept as first written.

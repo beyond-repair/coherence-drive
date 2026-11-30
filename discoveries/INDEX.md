@@ -1050,3 +1050,10 @@ A 2026-11-30 ~12:45 AM EST append adds DISC-0286 (THEOREM; Theorem FU, monotonic
 - DISC-0283 → DISC-0286. Label: mathematical. FR's [-15/2,-3] picture plus FU.1/FU.3 closes Delta_5 on (-16,1); FR float evaluator used in CI test.
 - DISC-0279 → DISC-0286. Label: mathematical. finiteness window / tail-bound line (FN -> FS.1) locates the pole -2^(n-1) used by FU.1.
 - DISC-0271 → DISC-0286. Label: mathematical. FF (with FH) Delta_n > 0 on [-1,1), right end of the FU.2 sign-change argument.
+
+A 2026-11-30 ~7:10 AM EST append adds DISC-0287 (THEOREM; Theorem FV, Delta_6 closed on its whole window, beta_6 the only zero of Delta_6 on (-32,1)) from informational-flux-identity ae140b715461. File: [mathematics/DISC-0287-theorem-FV-delta6-closed-whole-window.md](mathematics/DISC-0287-theorem-FV-delta6-closed-whole-window.md).
+
+- DISC-0286 → DISC-0287. Label: mathematical. FU.3's code at n = 6 closes FU's kept limit 'Delta_6 closure'; FU.1 supplies the pole strip (-32,-32+eps_6].
+- DISC-0284 → DISC-0287. Label: mathematical. FS.3/FS.4 supply [-15/2,-3] and the simple zero beta_6 in (-59/8,-29/4); FS's kept limit (-32,-15/2) closed.
+- DISC-0277 → DISC-0287. Label: mathematical. FL.2 gives Delta_6 > 0 on [-3,-1].
+- DISC-0271 → DISC-0287. Label: mathematical. FF gives Delta_6 > 0 on [-1,1).
