@@ -1057,3 +1057,11 @@ A 2026-11-30 ~7:10 AM EST append adds DISC-0287 (THEOREM; Theorem FV, Delta_6 cl
 - DISC-0284 → DISC-0287. Label: mathematical. FS.3/FS.4 supply [-15/2,-3] and the simple zero beta_6 in (-59/8,-29/4); FS's kept limit (-32,-15/2) closed.
 - DISC-0277 → DISC-0287. Label: mathematical. FL.2 gives Delta_6 > 0 on [-3,-1].
 - DISC-0271 → DISC-0287. Label: mathematical. FF gives Delta_6 > 0 on [-1,1).
+
+A 2026-12-06 ~6:15 AM EST append adds DISC-0288 (THEOREM; Theorem FW, Delta_7 closed on its whole window, beta_7 in (-41/4,-81/8) the only zero of Delta_7 on (-64,1)) from informational-flux-identity b8bd81ef2892. File: [mathematics/DISC-0288-theorem-FW-delta7-closed-whole-window.md](mathematics/DISC-0288-theorem-FW-delta7-closed-whole-window.md).
+
+- DISC-0287 → DISC-0288. Label: mathematical. Same pipeline one step up; FV's kept limit 'zero count n >= 7 below -15/2' closed for n = 7.
+- DISC-0286 → DISC-0288. Label: mathematical. FU.1 supplies the pole strip (-64,-64+eps_7]; FU.3 MONO cells reused; FU.2 odd count at n = 7 settled as 1.
+- DISC-0285 → DISC-0288. Label: mathematical. FT.1 supplies [-15/2,-3]; FT Taylor cells reused; 'beta_7 OPEN' located in (-41/4,-81/8).
+- DISC-0277 → DISC-0288. Label: mathematical. FL.2 gives Delta_7 > 0 on [-3,-1].
+- DISC-0271 → DISC-0288. Label: mathematical. FF gives Delta_7 > 0 on [-1,1).

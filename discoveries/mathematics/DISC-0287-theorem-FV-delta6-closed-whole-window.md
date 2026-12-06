@@ -166,3 +166,4 @@ Single-cell spot check (as in item 2): `python3 -c "import sys; sys.path.insert(
 
 ## Change History
 - 2026-11-30 ~7:10 AM EST: created.
+- 2026-12-06 ~6:15 AM EST: status note. The open item "number of zeros of Δ_n, n ≥ 7, below −15/2" (Mathematical Status, Open Questions) is settled for n = 7 by Theorem FW (informational-flux-identity b8bd81ef2892; DISC-0288): 361 Arb cells give Δ₇ < 0 on [−64 + ε₇, −41/4], Δ₇′ > 0 on [−41/4, −81/8], Δ₇ > 0 on [−81/8, −15/2], so with FU.1, FT.1, FL.2 and FF, β₇ ∈ (−41/4, −81/8) is the only zero of Δ₇ on (−64, 1), simple (THEOREM). The Next Experiment "certify β₇ near −10.19 with FS/FT Taylor cells, including a derivative cell" was done by FW (with a new script rather than FU_NS=7). n ≥ 8 stays OPEN. The text above is kept as first written.
