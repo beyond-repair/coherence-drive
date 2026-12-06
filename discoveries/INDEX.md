@@ -1072,3 +1072,8 @@ A 2026-12-06 ~10:20 AM EST append adds DISC-0289 (THEOREM; Theorem FX, stencil s
 - DISC-0130 → DISC-0289. Label: conceptual. Residual is also stencil-dependent, a second reason it is not a Stage 2 result.
 - DISC-0135 → DISC-0289. Label: mathematical. Green–Gauss equals the finest one-sided rule; coarser cells do not.
 - DISC-0275 → DISC-0289. Label: mathematical. FJ's sign is the m = n case; FX adds m = 0 (zero) and 1 <= m < n (negative, n <= 4).
+
+A 2026-12-06 ~11:20 AM EST append adds DISC-0290 (THEOREM; Theorem FY, stencil family at n = 5 and no constant ratio) from informational-flux-identity ae56582328e6. File: [mathematics/DISC-0290-theorem-FY-mesh-stencil-n5-no-constant-ratio.md](mathematics/DISC-0290-theorem-FY-mesh-stencil-n5-no-constant-ratio.md).
+
+- DISC-0289 → DISC-0290. Label: mathematical. Extends FX.2 to n = 5; tests FX.2' shape at alpha = 0.45 (fails).
+- DISC-0275 → DISC-0290. Label: mathematical. kappa_(5,5) is the n = 5 FJ/BA constant.

@@ -127,3 +127,4 @@ python3 -m pytest -q tests/test_cli.py -k Stencil
 
 ## Change History
 - 2026-12-06 ~10:20 AM EST: created.
+- 2026-12-06 ~11:20 AM EST: status note. Kept limit 'sign for n >= 5' settled at n = 5 by Theorem FY (informational-flux-identity ae56582328e6; DISC-0290): kappa_(5,m)(0.45) < 0 for m = 1..5. FY.2 rejects an n-independent per-level ratio at alpha = 0.45. FX status unchanged; the text above is kept as first written.
