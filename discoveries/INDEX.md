@@ -1065,3 +1065,10 @@ A 2026-12-06 ~6:15 AM EST append adds DISC-0288 (THEOREM; Theorem FW, Delta_7 cl
 - DISC-0285 → DISC-0288. Label: mathematical. FT.1 supplies [-15/2,-3]; FT Taylor cells reused; 'beta_7 OPEN' located in (-41/4,-81/8).
 - DISC-0277 → DISC-0288. Label: mathematical. FL.2 gives Delta_7 > 0 on [-3,-1].
 - DISC-0271 → DISC-0288. Label: mathematical. FF gives Delta_7 > 0 on [-1,1).
+
+A 2026-12-06 ~10:20 AM EST append adds DISC-0289 (THEOREM; Theorem FX, stencil scale and the BA mesh residual) from informational-flux-identity 98c1a45f14ee. File: [mathematics/DISC-0289-theorem-FX-mesh-residual-stencil-scale.md](mathematics/DISC-0289-theorem-FX-mesh-residual-stencil-scale.md).
+
+- DISC-0129 → DISC-0289. Label: mathematical. BA is the m = n member; 'other gradient rules' answered for this family.
+- DISC-0130 → DISC-0289. Label: conceptual. Residual is also stencil-dependent, a second reason it is not a Stage 2 result.
+- DISC-0135 → DISC-0289. Label: mathematical. Green–Gauss equals the finest one-sided rule; coarser cells do not.
+- DISC-0275 → DISC-0289. Label: mathematical. FJ's sign is the m = n case; FX adds m = 0 (zero) and 1 <= m < n (negative, n <= 4).

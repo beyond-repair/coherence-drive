@@ -76,3 +76,4 @@ python3 scripts/mesh_maxwell_sign.py at informational-flux-identity 6ed602d4a370
 
 ## Change History
 - 2026-11-29 ~9:05 AM EST: created.
+- 2026-12-06 ~10:20 AM EST: scope note. FJ's kappa_n < 0 is the m = n (finest corner cell) case; Theorem FX (DISC-0289) shows the level-0 corner-cell rule gives kappa_(n,0) = 0, while 1 <= m <= n <= 4 stay negative. FJ's THEOREM status is unchanged. The text above is kept as first written.
